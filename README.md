@@ -49,7 +49,12 @@ This project demonstrates a wide range of Power BI and data analysis skills appl
 
 ## Dashboard Overview
 
+![alt text](Dashboard_overview.gif)
+
 The dashboard is structured into four dedicated pages, each designed to answer a different analytical question and guide the user from global trends to deeper insights.
+
+[View interactive dashboard here on the Power BI Service](https://app.powerbi.com/view?r=eyJrIjoiYTQyYzliZjUtMjlhMy00OGJkLTljMjctN2RiMzQ0NDViMjhiIiwidCI6ImRmODY3OWNkLWE4MGUtNDVkOC05OWFjLWM4M2VkN2ZmOTVhMCJ9)
+
 
 ### 🌍 Global Fertility Overview
 ![alt text](<Global Fertility Overview.png>)
